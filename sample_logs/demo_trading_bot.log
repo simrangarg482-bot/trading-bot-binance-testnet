@@ -1,0 +1,2 @@
+2026-07-03 11:04:52 | INFO     | trading_bot | Validated order request: OrderRequest(symbol='BTCUSDT', side='BUY', order_type='MARKET', quantity=0.01, price=None, stop_price=None, time_in_force='GTC')
+2026-07-03 11:04:52 | INFO     | trading_bot | Validated order request: OrderRequest(symbol='ETHUSDT', side='SELL', order_type='LIMIT', quantity=1.5, price=3000.0, stop_price=None, time_in_force='GTC')
